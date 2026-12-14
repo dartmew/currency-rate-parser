@@ -310,12 +310,20 @@ JFR/`jcmd` (команды в отчёте) — они дают те же дан
 
 ## 11. Где лежат материалы
 
+Полная карта материалов по пяти требованиям проверки —
+[`docs/README.md`](docs/README.md).
+
 В репозитории:
 
+- `docs/README.md` — навигация по исходникам, презентации, Grafana/JMeter, выводам
+  и отчёту о настройке;
+- `docs/PERFORMANCE_CONCLUSIONS.md` — краткие выводы до/после;
+- `docs/SETUP_JVM_VISUALVM_MICROMETER_PROMETHEUS.md` — настройка JVM, VisualVM,
+  Micrometer и Prometheus;
 - `docs/Итоговый_отчет_вариант_4.docx` / `.pdf` — полный отчёт;
 - `presentation/Итоговая_презентация_вариант_4.pptx` / `.pdf` — презентация;
-- `docs/evidence` — скриншоты Grafana/Jaeger, thread/heap-дампы, JFR, GC-лог, логи,
-  JMH-результаты;
+- `docs/evidence` — скриншоты Grafana/VisualVM/Jaeger, thread/heap-дампы, JFR, GC-лог,
+  логи, JMH-результаты;
 - `docs/charts` — графики JMH/JMeter/GC;
 - `loadtest` — JMX-планы, 2000 уникальных пар, JTL и HTML-отчёты;
 - `infra` — Prometheus, Grafana provisioning/dashboard, docker-compose, Jaeger;

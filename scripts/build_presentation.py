@@ -37,6 +37,9 @@ LIGHT_GRAY = RGBColor(0xE5, 0xE7, 0xEB)
 class Deck:
     def __init__(self):
         self.prs = Presentation()
+        self.prs.core_properties.author = "Прибылов Василий (dartmew)"
+        self.prs.core_properties.title = "Управление производительностью приложений — вариант 4"
+        self.prs.core_properties.subject = "currency-rate-parser: анализ и оптимизация производительности"
         self.prs.slide_width = Inches(13.333)
         self.prs.slide_height = Inches(7.5)
         self.blank = self.prs.slide_layouts[6]
@@ -211,7 +214,7 @@ class Deck:
                   bold=True)
         self.text(slide, "Анализ и оптимизация\nпроизводительности\nмногопоточного парсера\nкурсов валют",
                   0.9, 2.75, 8.7, 2.15, size=35, color=WHITE, bold=True, line_spacing=1.0)
-        self.text(slide, "Василий · currency-rate-parser", 0.9, 5.5, 8.5, 0.35, size=17,
+        self.text(slide, "Прибылов Василий · currency-rate-parser", 0.9, 5.5, 8.5, 0.35, size=17,
                   color=RGBColor(0xC9, 0xD5, 0xE3))
         self.text(slide, "14 декабря 2026 г. · GitHub: dartmew/currency-rate-parser", 0.9, 5.92,
                   9.5, 0.35, size=13, color=RGBColor(0x9F, 0xB3, 0xC8))
@@ -601,12 +604,12 @@ class Deck:
         self.rect(slide, 0.9, 3.95, 2.2, 0.06, TEAL, radius=False)
         self.text(slide, "Материалы", 0.9, 4.25, 3.0, 0.35, size=15, color=RGBColor(0xA7, 0xD8, 0xCB), bold=True)
         self.text(slide, "Итоговый отчёт DOCX/PDF  ·  исходный код и README  ·  Grafana dashboard  ·  "
-                         "JMeter HTML и JMH-результаты  ·  docs/evidence", 0.9, 4.65, 10.5, 0.8,
+                         "JMeter HTML и JMH-результаты  ·  docs/README.md", 0.9, 4.65, 10.5, 0.8,
                   size=15, color=WHITE, line_spacing=1.1)
         self.text(slide, "github.com/dartmew/currency-rate-parser", 0.9, 5.75, 9.0, 0.4,
                   size=17, color=RGBColor(0xC9, 0xD5, 0xE3))
         self.text(slide, "Вариант 4 · 26.12.2026", 0.9, 6.25, 6.0, 0.35, size=13, color=RGBColor(0x9F, 0xB3, 0xC8))
-        self.notes(slide, "Спасибо за внимание. Ссылки на исходники и артефакты — в папке proizvoditelnost.")
+        self.notes(slide, "Спасибо за внимание. Ссылки на исходники и артефакты — в README и docs/README.md.")
 
 
 if __name__ == "__main__":

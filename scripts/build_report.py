@@ -26,6 +26,10 @@ GRAY = RGBColor(0x4B, 0x55, 0x63)
 class Report:
     def __init__(self):
         self.doc = Document()
+        self.doc.core_properties.author = "Прибылов Василий (dartmew)"
+        self.doc.core_properties.title = "Анализ и оптимизация производительности многопоточного парсера курсов валют"
+        self.doc.core_properties.subject = "Управление производительностью приложений — вариант 4"
+        self.doc.core_properties.comments = "https://github.com/dartmew/currency-rate-parser"
         self._setup_page()
         self._setup_styles()
         self._setup_header_footer()
@@ -250,7 +254,7 @@ class Report:
             self.doc.add_paragraph()
 
         for text in [
-            "Выполнил: Василий (GitHub: dartmew)",
+            "Выполнил: Прибылов Василий (GitHub: dartmew)",
             "Проверил: Василий Москалев",
             "Репозиторий: github.com/dartmew/currency-rate-parser",
             "14 декабря 2026 г.",
@@ -1413,13 +1417,18 @@ def add_appendix_b(report: Report):
     report.page_break()
     report.h1("Приложение Б. Состав проекта и артефакты")
     report.p(
-        "Итоговый комплект находится в папке proizvoditelnost. Исходный код — в "
-        "currency-rate-parser; вспомогательные материалы — в соседних каталогах."
+        "Итоговый комплект находится в репозитории currency-rate-parser. Исходный код, "
+        "отчёт, презентация, нагрузочные тесты и конфигурация наблюдаемости лежат в "
+        "его каталогах."
     )
     report.bullets([
-        "currency-rate-parser — исходный код, pom.xml, Dockerfile, README, benchmark и "
+        "корень репозитория — исходный код, pom.xml, Dockerfile, README, benchmark и "
         "run-jmh.ps1;",
-        "docs/evidence — скриншоты Grafana/Jaeger, JSON thread/heap-метрик, JFR, "
+        "docs/README.md — карта материалов по пяти требованиям проверки;",
+        "docs/PERFORMANCE_CONCLUSIONS.md — краткие выводы до/после;",
+        "docs/SETUP_JVM_VISUALVM_MICROMETER_PROMETHEUS.md — настройка JVM, VisualVM, "
+        "Micrometer и Prometheus;",
+        "docs/evidence — скриншоты Grafana/VisualVM/Jaeger, JSON thread/heap-метрик, JFR, "
         "GC-лог, class histogram, JMH-результаты, H2 EXPLAIN, Jaeger-трейсы;",
         "docs/charts — архитектурная схема и графики JMH/JMeter/GC;",
         "loadtest — JMX-планы, rate-lookup.csv, JTL, HTML-отчёты и сводка JMeter;",
@@ -1433,6 +1442,9 @@ def add_appendix_b(report: Report):
         "Таблица 15. Основные артефакты и их назначение",
         ["Артефакт", "Назначение"],
         [
+            ["docs/README.md", "Карта материалов для проверки"],
+            ["docs/PERFORMANCE_CONCLUSIONS.md", "Краткие выводы до/после"],
+            ["docs/SETUP_JVM_VISUALVM_MICROMETER_PROMETHEUS.md", "Отчёт по настройке инструментов"],
             ["docs/evidence/grafana-dashboard-final.png", "Скриншот Grafana за финальный прогон"],
             ["docs/evidence/jaeger-trace.png", "Диаграмма /api/fetch в Jaeger"],
             ["docs/evidence/visualvm-monitor.png", "VisualVM Monitor под нагрузкой"],
