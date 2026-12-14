@@ -39,3 +39,4 @@ Thumbs.db
 ### Logs ###
 *.log
 parser_history.log
+logs/
