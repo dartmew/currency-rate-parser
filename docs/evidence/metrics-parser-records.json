@@ -1,0 +1,1 @@
+{"availableTags":[{"tag":"result","values":["saved","rejected"]},{"tag":"application","values":["currency-rate-parser"]},{"tag":"variant","values":["4"]}],"description":"Записи, фактически записанные в БД","measurements":[{"statistic":"COUNT","value":108.0}],"name":"currency.parser.records"}

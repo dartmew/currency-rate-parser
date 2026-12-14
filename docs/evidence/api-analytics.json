@@ -1,0 +1,58 @@
+﻿{
+    "totalRecords":  54,
+    "uniqueCurrencies":  54,
+    "currenciesAbove50":  {
+                              "AUD":  1,
+                              "BDT":  1,
+                              "BHD":  1,
+                              "BOB":  1,
+                              "CAD":  1,
+                              "CHF":  1,
+                              "DZD":  1,
+                              "ETB":  1,
+                              "EUR":  1,
+                              "GBP":  1,
+                              "INR":  1,
+                              "JPY":  1,
+                              "KGS":  1,
+                              "KRW":  1,
+                              "NGN":  1,
+                              "NOK":  1,
+                              "OMR":  1,
+                              "RSD":  1,
+                              "SEK":  1,
+                              "SGD":  1,
+                              "TJS":  1,
+                              "USD":  1,
+                              "UZS":  1,
+                              "XDR":  1
+                          },
+    "sumOfRates":  2932.0569,
+    "averageRate":  54.29735,
+    "top3":  [
+                 {
+                     "currencyCode":  "BHD",
+                     "currencyName":  "ÐÐ°Ñ\u0085ÑÐµÐ¹Ð½ÑÐºÐ¸Ð¹ Ð´Ð¸Ð½Ð°Ñ",
+                     "dailyChange":  0.0,
+                     "date":  "2026-12-14",
+                     "id":  60,
+                     "rate":  221.9781
+                 },
+                 {
+                     "currencyCode":  "OMR",
+                     "currencyName":  "ÐÐ¼Ð°Ð½ÑÐºÐ¸Ð¹ ÑÐ¸Ð°Ð»",
+                     "dailyChange":  0.0,
+                     "date":  "2026-12-14",
+                     "id":  87,
+                     "rate":  217.1178
+                 },
+                 {
+                     "currencyCode":  "XDR",
+                     "currencyName":  "Ð¡ÐÐ  (ÑÐ¿ÐµÑÐ¸Ð°Ð»ÑÐ½ÑÐµ Ð¿ÑÐ°Ð²Ð° Ð·Ð°Ð¸Ð¼ÑÑÐ²Ð¾Ð²Ð°Ð½Ð¸Ñ)",
+                     "dailyChange":  0.0,
+                     "date":  "2026-12-14",
+                     "id":  91,
+                     "rate":  111.4858
+                 }
+             ]
+}

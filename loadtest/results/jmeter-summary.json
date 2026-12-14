@@ -1,0 +1,150 @@
+[
+  {
+    "file": "C:\\Users\\dartmew\\Documents\\deepseek-harness\\default-workspace\\proizvoditelnost\\loadtest\\results\\baseline-analytics\\result.jtl",
+    "duration_s": 4.785,
+    "overall": {
+      "samples": 100,
+      "failures": 0,
+      "avg_ms": 412.51,
+      "min_ms": 177,
+      "p50_ms": 424.5,
+      "p90_ms": 536.2,
+      "p95_ms": 599.4499999999998,
+      "p99_ms": 662.8199999999999,
+      "max_ms": 663,
+      "throughput_rps": 20.89864158829676
+    },
+    "labels": {
+      "GET /api/analytics": {
+        "samples": 100,
+        "failures": 0,
+        "avg_ms": 412.51,
+        "min_ms": 177,
+        "p50_ms": 424.5,
+        "p90_ms": 536.2,
+        "p95_ms": 599.4499999999998,
+        "p99_ms": 662.8199999999999,
+        "max_ms": 663,
+        "throughput_rps": 20.89864158829676
+      }
+    },
+    "run": "baseline-analytics"
+  },
+  {
+    "file": "C:\\Users\\dartmew\\Documents\\deepseek-harness\\default-workspace\\proizvoditelnost\\loadtest\\results\\baseline-mixed\\result.jtl",
+    "duration_s": 2.097,
+    "overall": {
+      "samples": 1800,
+      "failures": 0,
+      "avg_ms": 10.413333333333334,
+      "min_ms": 1,
+      "p50_ms": 7.0,
+      "p90_ms": 19.0,
+      "p95_ms": 26.0,
+      "p99_ms": 51.98000000000002,
+      "max_ms": 435,
+      "throughput_rps": 858.3690987124463
+    },
+    "labels": {
+      "GET /api/answer": {
+        "samples": 900,
+        "failures": 0,
+        "avg_ms": 7.682222222222222,
+        "min_ms": 1,
+        "p50_ms": 3.0,
+        "p90_ms": 7.0,
+        "p95_ms": 13.0,
+        "p99_ms": 189.83000000000015,
+        "max_ms": 435,
+        "throughput_rps": 481.283422459893
+      },
+      "GET /api/rate": {
+        "samples": 900,
+        "failures": 0,
+        "avg_ms": 13.144444444444444,
+        "min_ms": 2,
+        "p50_ms": 10.0,
+        "p90_ms": 24.0,
+        "p95_ms": 30.949999999999932,
+        "p99_ms": 45.99000000000001,
+        "max_ms": 67,
+        "throughput_rps": 429.18454935622316
+      }
+    },
+    "run": "baseline-mixed"
+  },
+  {
+    "file": "C:\\Users\\dartmew\\Documents\\deepseek-harness\\default-workspace\\proizvoditelnost\\loadtest\\results\\optimized-analytics\\result.jtl",
+    "duration_s": 0.846,
+    "overall": {
+      "samples": 100,
+      "failures": 0,
+      "avg_ms": 13.77,
+      "min_ms": 1,
+      "p50_ms": 3.0,
+      "p90_ms": 6.900000000000006,
+      "p95_ms": 180.8999999999993,
+      "p99_ms": 205.99,
+      "max_ms": 206,
+      "throughput_rps": 118.2033096926714
+    },
+    "labels": {
+      "GET /api/analytics": {
+        "samples": 100,
+        "failures": 0,
+        "avg_ms": 13.77,
+        "min_ms": 1,
+        "p50_ms": 3.0,
+        "p90_ms": 6.900000000000006,
+        "p95_ms": 180.8999999999993,
+        "p99_ms": 205.99,
+        "max_ms": 206,
+        "throughput_rps": 118.2033096926714
+      }
+    },
+    "run": "optimized-analytics"
+  },
+  {
+    "file": "C:\\Users\\dartmew\\Documents\\deepseek-harness\\default-workspace\\proizvoditelnost\\loadtest\\results\\optimized-mixed\\result.jtl",
+    "duration_s": 1.921,
+    "overall": {
+      "samples": 1800,
+      "failures": 0,
+      "avg_ms": 3.0694444444444446,
+      "min_ms": 1,
+      "p50_ms": 3.0,
+      "p90_ms": 5.0,
+      "p95_ms": 6.0,
+      "p99_ms": 9.0,
+      "max_ms": 34,
+      "throughput_rps": 937.0119729307652
+    },
+    "labels": {
+      "GET /api/answer": {
+        "samples": 900,
+        "failures": 0,
+        "avg_ms": 3.6766666666666667,
+        "min_ms": 1,
+        "p50_ms": 3.0,
+        "p90_ms": 6.0,
+        "p95_ms": 7.0,
+        "p99_ms": 10.990000000000009,
+        "max_ms": 34,
+        "throughput_rps": 479.48854555141185
+      },
+      "GET /api/rate": {
+        "samples": 900,
+        "failures": 0,
+        "avg_ms": 2.462222222222222,
+        "min_ms": 1,
+        "p50_ms": 2.0,
+        "p90_ms": 4.0,
+        "p95_ms": 5.0,
+        "p99_ms": 7.0,
+        "max_ms": 34,
+        "throughput_rps": 468.5059864653826
+      }
+    },
+    "run": "optimized-mixed"
+  }
+]

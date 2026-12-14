@@ -40,3 +40,6 @@ Thumbs.db
 *.log
 parser_history.log
 logs/
+!docs/evidence/*.log
+!loadtest/jmeter.log
+!loadtest/results/*/jmeter.log

@@ -1,0 +1,1 @@
+{"availableTags":[{"tag":"result","values":["error","success","coalesced"]},{"tag":"application","values":["currency-rate-parser"]},{"tag":"variant","values":["4"]}],"description":"Количество завершённых парсингов","measurements":[{"statistic":"COUNT","value":2.0}],"name":"currency.parser.tasks"}

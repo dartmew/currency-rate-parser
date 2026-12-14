@@ -1,0 +1,383 @@
+﻿{
+    "data":  [
+                 {
+                     "traceID":  "9b78818c6925dc840abe88e9b45b526a",
+                     "spans":  [
+                                   {
+                                       "traceID":  "9b78818c6925dc840abe88e9b45b526a",
+                                       "spanID":  "6fb5c1743c5ca6e7",
+                                       "operationName":  "parser.download",
+                                       "references":  [
+                                                          {
+                                                              "refType":  "CHILD_OF",
+                                                              "traceID":  "9b78818c6925dc840abe88e9b45b526a",
+                                                              "spanID":  "7b51b1849290b10e"
+                                                          }
+                                                      ],
+                                       "startTime":  1797272139641332,
+                                       "duration":  915138,
+                                       "tags":  [
+                                                    {
+                                                        "key":  "internal.span.format",
+                                                        "type":  "string",
+                                                        "value":  "otlp"
+                                                    },
+                                                    {
+                                                        "key":  "otel.scope.name",
+                                                        "type":  "string",
+                                                        "value":  "org.springframework.boot"
+                                                    },
+                                                    {
+                                                        "key":  "otel.scope.version",
+                                                        "type":  "string",
+                                                        "value":  "4.1.2"
+                                                    },
+                                                    {
+                                                        "key":  "otel.status_code",
+                                                        "type":  "string",
+                                                        "value":  "OK"
+                                                    },
+                                                    {
+                                                        "key":  "parser.stage",
+                                                        "type":  "string",
+                                                        "value":  "download"
+                                                    },
+                                                    {
+                                                        "key":  "span.kind",
+                                                        "type":  "string",
+                                                        "value":  "internal"
+                                                    }
+                                                ],
+                                       "logs":  [
+
+                                                ],
+                                       "processID":  "p1",
+                                       "warnings":  null
+                                   },
+                                   {
+                                       "traceID":  "9b78818c6925dc840abe88e9b45b526a",
+                                       "spanID":  "7d5bce10e0872e1a",
+                                       "operationName":  "parser.persist",
+                                       "references":  [
+                                                          {
+                                                              "refType":  "CHILD_OF",
+                                                              "traceID":  "9b78818c6925dc840abe88e9b45b526a",
+                                                              "spanID":  "7b51b1849290b10e"
+                                                          }
+                                                      ],
+                                       "startTime":  1797272140611632,
+                                       "duration":  70699,
+                                       "tags":  [
+                                                    {
+                                                        "key":  "internal.span.format",
+                                                        "type":  "string",
+                                                        "value":  "otlp"
+                                                    },
+                                                    {
+                                                        "key":  "otel.scope.name",
+                                                        "type":  "string",
+                                                        "value":  "org.springframework.boot"
+                                                    },
+                                                    {
+                                                        "key":  "otel.scope.version",
+                                                        "type":  "string",
+                                                        "value":  "4.1.2"
+                                                    },
+                                                    {
+                                                        "key":  "otel.status_code",
+                                                        "type":  "string",
+                                                        "value":  "OK"
+                                                    },
+                                                    {
+                                                        "key":  "parser.stage",
+                                                        "type":  "string",
+                                                        "value":  "persist"
+                                                    },
+                                                    {
+                                                        "key":  "span.kind",
+                                                        "type":  "string",
+                                                        "value":  "internal"
+                                                    }
+                                                ],
+                                       "logs":  [
+
+                                                ],
+                                       "processID":  "p1",
+                                       "warnings":  null
+                                   },
+                                   {
+                                       "traceID":  "9b78818c6925dc840abe88e9b45b526a",
+                                       "spanID":  "7b51b1849290b10e",
+                                       "operationName":  "parser.fetch",
+                                       "references":  [
+                                                          {
+                                                              "refType":  "CHILD_OF",
+                                                              "traceID":  "9b78818c6925dc840abe88e9b45b526a",
+                                                              "spanID":  "74dbde98aff715bf"
+                                                          }
+                                                      ],
+                                       "startTime":  1797272139640871,
+                                       "duration":  1042592,
+                                       "tags":  [
+                                                    {
+                                                        "key":  "internal.span.format",
+                                                        "type":  "string",
+                                                        "value":  "otlp"
+                                                    },
+                                                    {
+                                                        "key":  "otel.scope.name",
+                                                        "type":  "string",
+                                                        "value":  "org.springframework.boot"
+                                                    },
+                                                    {
+                                                        "key":  "otel.scope.version",
+                                                        "type":  "string",
+                                                        "value":  "4.1.2"
+                                                    },
+                                                    {
+                                                        "key":  "otel.status_code",
+                                                        "type":  "string",
+                                                        "value":  "OK"
+                                                    },
+                                                    {
+                                                        "key":  "span.kind",
+                                                        "type":  "string",
+                                                        "value":  "internal"
+                                                    }
+                                                ],
+                                       "logs":  [
+
+                                                ],
+                                       "processID":  "p1",
+                                       "warnings":  null
+                                   },
+                                   {
+                                       "traceID":  "9b78818c6925dc840abe88e9b45b526a",
+                                       "spanID":  "b928027a1f3666d9",
+                                       "operationName":  "http get",
+                                       "references":  [
+                                                          {
+                                                              "refType":  "CHILD_OF",
+                                                              "traceID":  "9b78818c6925dc840abe88e9b45b526a",
+                                                              "spanID":  "6fb5c1743c5ca6e7"
+                                                          }
+                                                      ],
+                                       "startTime":  1797272139664451,
+                                       "duration":  886486,
+                                       "tags":  [
+                                                    {
+                                                        "key":  "client.name",
+                                                        "type":  "string",
+                                                        "value":  "www.cbr-xml-daily.ru"
+                                                    },
+                                                    {
+                                                        "key":  "exception",
+                                                        "type":  "string",
+                                                        "value":  "none"
+                                                    },
+                                                    {
+                                                        "key":  "http.url",
+                                                        "type":  "string",
+                                                        "value":  "https://www.cbr-xml-daily.ru/daily_utf8.xml"
+                                                    },
+                                                    {
+                                                        "key":  "internal.span.format",
+                                                        "type":  "string",
+                                                        "value":  "otlp"
+                                                    },
+                                                    {
+                                                        "key":  "method",
+                                                        "type":  "string",
+                                                        "value":  "GET"
+                                                    },
+                                                    {
+                                                        "key":  "otel.scope.name",
+                                                        "type":  "string",
+                                                        "value":  "org.springframework.boot"
+                                                    },
+                                                    {
+                                                        "key":  "otel.scope.version",
+                                                        "type":  "string",
+                                                        "value":  "4.1.2"
+                                                    },
+                                                    {
+                                                        "key":  "otel.status_code",
+                                                        "type":  "string",
+                                                        "value":  "OK"
+                                                    },
+                                                    {
+                                                        "key":  "outcome",
+                                                        "type":  "string",
+                                                        "value":  "SUCCESS"
+                                                    },
+                                                    {
+                                                        "key":  "span.kind",
+                                                        "type":  "string",
+                                                        "value":  "client"
+                                                    },
+                                                    {
+                                                        "key":  "status",
+                                                        "type":  "string",
+                                                        "value":  "200"
+                                                    },
+                                                    {
+                                                        "key":  "uri",
+                                                        "type":  "string",
+                                                        "value":  "/daily_utf8.xml"
+                                                    }
+                                                ],
+                                       "logs":  [
+
+                                                ],
+                                       "processID":  "p1",
+                                       "warnings":  null
+                                   },
+                                   {
+                                       "traceID":  "9b78818c6925dc840abe88e9b45b526a",
+                                       "spanID":  "fe9eaba3c5968e59",
+                                       "operationName":  "parser.parse",
+                                       "references":  [
+                                                          {
+                                                              "refType":  "CHILD_OF",
+                                                              "traceID":  "9b78818c6925dc840abe88e9b45b526a",
+                                                              "spanID":  "7b51b1849290b10e"
+                                                          }
+                                                      ],
+                                       "startTime":  1797272140556733,
+                                       "duration":  54468,
+                                       "tags":  [
+                                                    {
+                                                        "key":  "internal.span.format",
+                                                        "type":  "string",
+                                                        "value":  "otlp"
+                                                    },
+                                                    {
+                                                        "key":  "otel.scope.name",
+                                                        "type":  "string",
+                                                        "value":  "org.springframework.boot"
+                                                    },
+                                                    {
+                                                        "key":  "otel.scope.version",
+                                                        "type":  "string",
+                                                        "value":  "4.1.2"
+                                                    },
+                                                    {
+                                                        "key":  "otel.status_code",
+                                                        "type":  "string",
+                                                        "value":  "OK"
+                                                    },
+                                                    {
+                                                        "key":  "parser.stage",
+                                                        "type":  "string",
+                                                        "value":  "parse"
+                                                    },
+                                                    {
+                                                        "key":  "span.kind",
+                                                        "type":  "string",
+                                                        "value":  "internal"
+                                                    }
+                                                ],
+                                       "logs":  [
+
+                                                ],
+                                       "processID":  "p1",
+                                       "warnings":  null
+                                   },
+                                   {
+                                       "traceID":  "9b78818c6925dc840abe88e9b45b526a",
+                                       "spanID":  "74dbde98aff715bf",
+                                       "operationName":  "http post /api/fetch",
+                                       "references":  [
+
+                                                      ],
+                                       "startTime":  1797272139639426,
+                                       "duration":  1048586,
+                                       "tags":  [
+                                                    {
+                                                        "key":  "exception",
+                                                        "type":  "string",
+                                                        "value":  "none"
+                                                    },
+                                                    {
+                                                        "key":  "http.url",
+                                                        "type":  "string",
+                                                        "value":  "/api/fetch"
+                                                    },
+                                                    {
+                                                        "key":  "internal.span.format",
+                                                        "type":  "string",
+                                                        "value":  "otlp"
+                                                    },
+                                                    {
+                                                        "key":  "method",
+                                                        "type":  "string",
+                                                        "value":  "POST"
+                                                    },
+                                                    {
+                                                        "key":  "otel.scope.name",
+                                                        "type":  "string",
+                                                        "value":  "org.springframework.boot"
+                                                    },
+                                                    {
+                                                        "key":  "otel.scope.version",
+                                                        "type":  "string",
+                                                        "value":  "4.1.2"
+                                                    },
+                                                    {
+                                                        "key":  "outcome",
+                                                        "type":  "string",
+                                                        "value":  "SUCCESS"
+                                                    },
+                                                    {
+                                                        "key":  "span.kind",
+                                                        "type":  "string",
+                                                        "value":  "server"
+                                                    },
+                                                    {
+                                                        "key":  "status",
+                                                        "type":  "string",
+                                                        "value":  "200"
+                                                    },
+                                                    {
+                                                        "key":  "uri",
+                                                        "type":  "string",
+                                                        "value":  "/api/fetch"
+                                                    }
+                                                ],
+                                       "logs":  [
+
+                                                ],
+                                       "processID":  "p1",
+                                       "warnings":  null
+                                   }
+                               ],
+                     "processes":  {
+                                       "p1":  {
+                                                  "serviceName":  "currency-rate-parser",
+                                                  "tags":  [
+                                                               {
+                                                                   "key":  "telemetry.sdk.language",
+                                                                   "type":  "string",
+                                                                   "value":  "java"
+                                                               },
+                                                               {
+                                                                   "key":  "telemetry.sdk.name",
+                                                                   "type":  "string",
+                                                                   "value":  "opentelemetry"
+                                                               },
+                                                               {
+                                                                   "key":  "telemetry.sdk.version",
+                                                                   "type":  "string",
+                                                                   "value":  "1.62.0"
+                                                               }
+                                                           ]
+                                              }
+                                   },
+                     "warnings":  null
+                 }
+             ],
+    "total":  0,
+    "limit":  0,
+    "offset":  0,
+    "errors":  null
+}

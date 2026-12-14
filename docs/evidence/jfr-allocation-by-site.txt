@@ -1,0 +1,30 @@
+﻿
+                                                   Allocation by Site
+
+Method                                                                                              Allocation Pressure
+--------------------------------------------------------------------------------------------------- -------------------
+java.time.Instant.create(long, int)                                                                              34.24%
+java.io.ByteArrayOutputStream.<init>(int)                                                                        15.52%
+org.h2.value.ValueRow.get(Value[])                                                                                5.95%
+java.lang.Long.valueOf(long)                                                                                      5.89%
+org.h2.command.query.SelectGroups$Grouped.nextSource()                                                            3.18%
+org.h2.value.ValueDouble.get(double)                                                                              3.14%
+java.util.Collections$EmptyList.toArray()                                                                         3.13%
+java.nio.HeapByteBuffer.<init>(int, int, MemorySegment)                                                           2.72%
+jdk.internal.math.DoubleToDecimal.charsToString()                                                                 2.08%
+org.h2.mvstore.DataUtils.readString(ByteBuffer, int)                                                              1.85%
+java.util.Arrays.copyOf(byte[], int)                                                                              1.33%
+java.lang.reflect.Method.getParameterTypes()                                                                      1.21%
+java.math.BigDecimal.valueOf(long, int)                                                                           1.16%
+jdk.internal.math.DoubleToDecimal.<init>(boolean)                                                                 0.95%
+jdk.internal.math.DoubleToDecimal.toString(double)                                                                0.71%
+org.h2.mvstore.cache.CacheLongKeyLIRS$Segment.evictBlock()                                                        0.70%
+org.springframework.data.projection.ProxyProjectionFactory.createProjection(Class, Object)                        0.66%
+java.util.concurrent.ConcurrentHashMap.initTable()                                                                0.65%
+io.netty.resolver.InetSocketAddressResolver.lambda$doResolveAll$1(...)                                            0.62%
+org.h2.result.RowFactory$DefaultRowFactory.createRow()                                                            0.57%
+okhttp3.internal.connection.RealCall$AsyncCall.run()                                                              0.57%
+java.util.ArrayList.grow(int)                                                                                     0.56%
+org.springframework.core.ResolvableType.forType(...)                                                              0.52%
+com.google.protobuf.DoubleArrayList.addDouble(double)                                                             0.51%
+java.lang.StringUTF16.compress(char[], int, int)                                                                  0.49%

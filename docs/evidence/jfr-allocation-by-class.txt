@@ -1,0 +1,30 @@
+﻿
+                                                  Allocation by Class
+
+Object Type                                                                                         Allocation Pressure
+--------------------------------------------------------------------------------------------------- -------------------
+java.time.Instant                                                                                                34.24%
+byte[]                                                                                                           21.62%
+org.h2.value.ValueRow                                                                                             5.95%
+java.lang.Long                                                                                                    5.89%
+java.lang.Object[]                                                                                                4.34%
+org.h2.value.Value[]                                                                                              3.29%
+org.h2.value.ValueDouble                                                                                          3.14%
+java.lang.String                                                                                                  2.65%
+char[]                                                                                                            2.10%
+java.math.BigDecimal                                                                                              1.81%
+java.lang.Class[]                                                                                                 1.56%
+java.util.ArrayList                                                                                               0.76%
+jdk.internal.math.DoubleToDecimal                                                                                 0.71%
+java.lang.ref.WeakReference                                                                                       0.70%
+java.lang.StringBuilder                                                                                           0.68%
+java.util.concurrent.ConcurrentHashMap$Node[]                                                                     0.65%
+org.springframework.core.ResolvableType                                                                           0.52%
+double[]                                                                                                          0.51%
+java.lang.reflect.Method                                                                                          0.45%
+org.h2.mvstore.RootReference                                                                                      0.42%
+java.util.concurrent.ConcurrentHashMap$Node                                                                       0.36%
+org.springframework.aop.framework.ProxyFactory                                                                    0.34%
+org.h2.value.ValueDecfloat                                                                                        0.30%
+org.h2.result.Sparse                                                                                              0.30%
+org.h2.value.ValueDate                                                                                            0.28%

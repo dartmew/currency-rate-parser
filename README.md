@@ -36,8 +36,8 @@ Logback, JUnit 5, JMH 1.37, JMeter 5.6.3.
 | Критерий | Где реализовано |
 |---|---|
 | 1. Actuator, health/info/metrics, thread dump, HTTP-запросы | `spring-boot-starter-actuator`, `management.endpoints.web.exposure.include`, `HttpExchangeConfig`, `AsyncConfig`; `/actuator/threaddump`, `/actuator/metrics/http.server.requests`, `/actuator/httpexchanges`, `/actuator/heapdump` |
-| 2. Prometheus + Grafana, JMeter, throughput/latency, `@Transactional`, индексы | `micrometer-registry-prometheus`, `ParserMetrics`, `RatePersistenceService`, `@Table(indexes = ...)`, `CurrencyRateRepository`; конфигурация Grafana лежит в `../infra` |
-| 3. Кастомные метрики Micrometer, JMH, сравнение многопоточных решений, GC | `ParserMetrics` (counter + timer с гистограммой/SLO), `CurrencyParsingBenchmark`, `-prof gc`; JFR/GC-логи и `optimized.jfr` — в `../docs/evidence` |
+| 2. Prometheus + Grafana, JMeter, throughput/latency, `@Transactional`, индексы | `micrometer-registry-prometheus`, `ParserMetrics`, `RatePersistenceService`, `@Table(indexes = ...)`, `CurrencyRateRepository`; конфигурация Grafana лежит в `infra` |
+| 3. Кастомные метрики Micrometer, JMH, сравнение многопоточных решений, GC | `ParserMetrics` (counter + timer с гистограммой/SLO), `CurrencyParsingBenchmark`, `-prof gc`; JFR/GC-логи и `optimized.jfr` — в `docs/evidence` |
 | 4. OpenTelemetry/Jaeger, логирование этапов, сложность алгоритмов, bounded contexts | `Observation` на `parser.fetch/download/parse/persist`, OTLP-экспорт в Jaeger, корреляция логов; анализ сложности — в отчёте, архитектурные границы — в разделе ниже |
 | Транзакции в блокирующей модели | `RatePersistenceService.replaceRates()` — `@Transactional` только вокруг записи; сетевой вызов и парсинг вне транзакции |
 | Индексы и отсутствие N+1 | уникальный `(currency_code, date)`, `idx_currency_rates_date`, `idx_currency_rates_rate`; N+1-удаление заменено одним bulk-DELETE, аналитика — агрегатами БД |
@@ -143,7 +143,7 @@ java -jar target\Parser-0.0.1-SNAPSHOT.jar `
 ```
 
 В профиле `perf` отключён планировщик, чтобы внешний HTTP-источник не создавал фоновую
-нагрузку. Для наполнения 100k строк и JMeter-тестов см. `../loadtest` и `../scripts`.
+нагрузку. Для наполнения 100k строк и JMeter-тестов см. `loadtest` и `scripts`.
 
 ---
 
@@ -176,10 +176,10 @@ curl.exe http://localhost:8080/actuator/prometheus
 
 ### Prometheus + Grafana
 
-Готовый стек находится в `../infra`:
+Готовый стек находится в `infra`:
 
 ```bash
-cd ../infra
+cd infra
 docker compose up -d --build
 ```
 
@@ -255,9 +255,9 @@ analytics: 10 потоков, 100 запросов. Ошибок — 0.
 | Analytics | avg, мс | 412.51 | 13.77 | −96.7% |
 | Analytics | p95, мс | 599.45 | 180.90 | −69.8% |
 
-JMeter JTL и HTML-отчёты: `../loadtest/results`. Grafana-скриншоты:
-`../docs/evidence/grafana-dashboard-final.png`. Сводка JMeter:
-`../loadtest/results/jmeter-summary.csv`.
+JMeter JTL и HTML-отчёты: `loadtest/results`. Grafana-скриншоты:
+`docs/evidence/grafana-dashboard-final.png`. Сводка JMeter:
+`loadtest/results/jmeter-summary.csv`.
 
 ---
 
@@ -271,7 +271,7 @@ JVM запускается с G1 GC (`-Xms512m -Xmx2g`). JFR-профиль за
 `byte[]` ~18 МБ, `String` ~3.5 МБ, `Class` ~3.2 МБ; доминируют буферы/метаданные
 фреймворка и H2, утечки нет.
 
-JFR-файл и отчёты: `../docs/evidence/optimized.jfr`, `jfr-*.txt`,
+JFR-файл и отчёты: `docs/evidence/optimized.jfr`, `jfr-*.txt`,
 `jcmd-class-histogram.txt`, `optimized-gc.log`.
 
 **VisualVM:** для подключения нужен JMX-порт. Пример запуска:
@@ -309,7 +309,7 @@ java -Xms512m -Xmx2g `
 
 ## 11. Где лежат материалы
 
-В родительской папке `proizvoditelnost`:
+В репозитории:
 
 - `docs/Итоговый_отчет_вариант_4.docx` / `.pdf` — полный отчёт;
 - `presentation/Итоговая_презентация_вариант_4.pptx` / `.pdf` — презентация;
