@@ -503,7 +503,7 @@ class Deck:
         self.text(slide, "Instant 34,2 %  ·  byte[] 21,6 %  ·  H2 ValueRow 6,0 %  ·  Long 5,9 %",
                   0.75, 4.82, 6.6, 0.35, size=13, color=TEXT)
         self.text(slide, "Heap histogram: byte[] 18,0 МБ · String 3,5 МБ · Class 3,2 МБ. "
-                         "VisualVM подключается по JMX :9010; JFR/jcmd дают автоматизируемые доказательства.",
+                         "VisualVM Monitor — docs/evidence/visualvm-monitor.png; JFR/jcmd — в evidence.",
                   0.75, 5.15, 6.6, 0.35, size=11.5, color=MUTED)
         self.card(slide, 7.75, 4.38, 4.9, 1.55, "Парсинг 54 валют",
                   "≈0,24–0,26 МБ на операцию (JMH). Основное давление — служебные объекты "

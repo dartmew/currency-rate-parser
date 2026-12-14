@@ -287,8 +287,9 @@ java -Xms512m -Xmx2g `
 ```
 
 В VisualVM: `File → Add JMX Connection → localhost:9010`. Далее вкладки Monitor
-(CPU/heap/threads), Sampler и Heap Dump. Для анализа без GUI используйте JFR/`jcmd`
-(команды в отчёте) — они дают те же данные в автоматизируемом виде.
+(CPU/heap/threads), Sampler и Heap Dump. Фактический скриншот вкладки Monitor под
+HTTP-нагрузкой: `docs/evidence/visualvm-monitor.png`. Для анализа без GUI используйте
+JFR/`jcmd` (команды в отчёте) — они дают те же данные в автоматизируемом виде.
 
 ---
 

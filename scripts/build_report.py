@@ -991,9 +991,18 @@ def add_section_7(report: Report):
     )
     report.p(
         "В VisualVM выбирается File → Add JMX Connection → localhost:9010; далее доступны "
-        "Monitor (CPU, heap, threads), Sampler и Heap Dump. Для воспроизводимого набора "
-        "артефактов в отчёте использованы JFR и jcmd: они дают те же классы данных "
-        "(паузы, аллокации, гистограмму объектов) и запускаются в CLI."
+        "Monitor (CPU, heap, threads), Sampler и Heap Dump. На рис. 7 приведён реальный "
+        "снимок VisualVM 2.2.2 для этого приложения: видны пики CPU, heap, GC activity, "
+        "Classes и Threads во время серии HTTP-запросов /api/answer и /api/analytics."
+    )
+    report.figure(
+        EVIDENCE / "visualvm-monitor.png",
+        "Рис. 7. VisualVM 2.2.2: Monitor приложения под HTTP-нагрузкой",
+    )
+    report.p(
+        "Для воспроизводимого набора артефактов дополнительно использованы JFR и jcmd: "
+        "они дают те же классы данных (паузы, аллокации, гистограмму объектов) и "
+        "запускаются в CLI."
     )
     report.h2("7.2. JFR и GC-лог")
     report.p(
@@ -1020,7 +1029,7 @@ def add_section_7(report: Report):
     )
     report.figure(
         CHARTS / "gc-pauses.png",
-        "Рис. 7. GC-лог: паузы G1 и heap после сборки мусора",
+        "Рис. 8. GC-лог: паузы G1 и heap после сборки мусора",
     )
     report.p(
         "В окне 21–30 с (затенено) видны четыре young-паузы; они приходятся на "
@@ -1103,7 +1112,7 @@ def add_section_8(report: Report):
     ])
     report.figure(
         EVIDENCE / "jaeger-trace-cropped.png",
-        "Рис. 8. Jaeger: диаграмма /api/fetch с дочерними span'ами этапов парсинга",
+        "Рис. 9. Jaeger: диаграмма /api/fetch с дочерними span'ами этапов парсинга",
     )
     report.p(
         "Диаграмма показывает, что 87 % времени занимает загрузка XML; разбор и запись "
@@ -1426,6 +1435,7 @@ def add_appendix_b(report: Report):
         [
             ["docs/evidence/grafana-dashboard-final.png", "Скриншот Grafana за финальный прогон"],
             ["docs/evidence/jaeger-trace.png", "Диаграмма /api/fetch в Jaeger"],
+            ["docs/evidence/visualvm-monitor.png", "VisualVM Monitor под нагрузкой"],
             ["docs/evidence/jcmd-class-histogram.txt", "Гистограмма heap после нагрузки"],
             ["docs/evidence/optimized-gc.log", "Полный GC-лог G1"],
             ["docs/evidence/optimized.jfr", "JFR-запись под нагрузкой"],
